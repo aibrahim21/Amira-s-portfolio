@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Amira Hassan | Data Analyst</title>
+<meta name="description" content="Amira Hassan’s portfolio of data analysis, Power BI and web projects.">
+<link rel="preload" href="Outfit.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+<header><nav>
+<a class="brand" href="#top" aria-label="Amira Hassan home"><svg width="30" height="30" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linejoin="round"><path d="M2 27 11 5l9 22M6 18h22M18 5v22M28 5v22"/></svg></a>
+<div class="modes"><button aria-pressed="true">Vector</button><button aria-pressed="false">Voronoi</button></div>
+<div class="navlinks"><a href="#garden">Garden</a><a href="#about">About</a><button id="cv">CV</button><button id="gear" aria-label="Animation settings" aria-expanded="false" aria-controls="settings">⚙</button></div>
+</nav></header>
+<aside id="settings" hidden><div class="row"><h3 id="mode"></h3><button id="hide" aria-label="Close settings">×</button></div>
+<div id="ranges"></div><label>Palette<select id="palette"><option>Prism</option><option>Ocean</option><option>Orchid</option><option>Ember</option></select></label>
+<div class="row"><button id="pause">Pause</button><button id="clear">Clear canvas</button><button id="reset">Reset</button></div></aside>
+<main>
+<section id="hero"><canvas aria-hidden="true"></canvas><div class="intro"><h1>Amira Hassan</h1><p>Data analyst. Dashboard designer. Bioinformatics graduate.</p></div></section>
+<section id="garden" class="wrap section"><h2>Garden</h2><p>Data projects and ideas I’m exploring.</p>
+<div class="filters"><button aria-pressed="true">All</button><button aria-pressed="false">Project</button><button aria-pressed="false">Upcoming</button></div>
+<div id="grid"></div></section>
+<template id="resume">
+<h2 id="title">Amira Hassan</h2><p>Data Analyst · Cairo, Egypt</p>
+<div class="links"><a href="https://www.linkedin.com/in/amirah1999/">LinkedIn</a><a href="https://github.com/aibrahim21">GitHub</a><button onclick="window.print()">Print CV</button></div>
+<h3>Selected projects</h3>
+<p><strong>Airline Analysis</strong> · Built the Power BI data model and designed 16 report pages for a team project covering 59,627 routes and 20,815 reviews. Developed HTML and CSS visuals and helped embed the report in a web portal.</p>
+<p><strong>Student Performance</strong> · Designed a Power BI report in Figma and built filters for comparing three subject scores across 1,000 students.</p>
+<p><strong>Sleep &amp; Lifestyle</strong> · Explored sleep and stress patterns for 374 people across 11 occupations.</p>
+<h3>Technical skills</h3><p>Power BI, DAX, Power Query, Excel, SQL, PostgreSQL, Python, pandas, Figma, HTML, CSS and JavaScript.</p>
+<h3>Training</h3><p>Route Academy · Data Analysis, 2026<br>Information Technology Institute · Full-stack development and data analysis, 2025</p>
+<h3>Education</h3><p>Assiut University · B.Sc. in Biomathematics, Bioinformatics and Computational Biology, 2022<br>Michigan State University · Computer Science exchange, 2019</p>
+</template>
+<section class="wrap section split" id="about"><h2>About me</h2><div><p>I’m Amira, a data analyst based in Cairo, Egypt. I studied bioinformatics at Assiut University and spent a semester studying computer science at Michigan State University.</p><p>My first question when I open a dataset is “What does one row represent?” My last one is “What will someone understand when they click this filter?” That second question draws on my experience in web development.</p>
+<dl><dt>Analysis</dt><dd>SQL, PostgreSQL, Python, pandas, Excel</dd><dt>Reporting</dt><dd>Power BI, DAX, Power Query</dd><dt>Design</dt><dd>Figma, HTML, CSS, JavaScript</dd></dl></div></section>
+</main>
+<footer id="contact"><div class="wrap section split"><h2>Get in touch</h2><div><p>I’m interested in data analyst and business intelligence roles. Reach me on LinkedIn to talk about a project or an opportunity.</p><div class="links"><a class="primary" href="https://www.linkedin.com/in/amirah1999/">Connect on LinkedIn</a><a href="https://github.com/aibrahim21">GitHub</a></div></div></div></footer>
+<dialog aria-labelledby="title"><button class="close" aria-label="Close project">×</button><div id="detail"></div></dialog>
+<script src="portfolio.js"></script><script src="art.js"></script></body></html>
+
