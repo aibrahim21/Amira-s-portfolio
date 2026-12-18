@@ -68,3 +68,26 @@ output{font:13px var(--mono);width:46px;text-align:right}
 @media(prefers-reduced-motion:reduce){:root{scroll-behavior:auto}}
 @media print{body>*:not(dialog),dialog .close,.links button{display:none!important}body:has(dialog[open]),dialog[open]{position:static;overflow:visible;width:100%;max-height:none;background:white;color:black;box-shadow:none}dialog::backdrop{background:none}dialog p,dialog a{color:black}dialog a:after{content:" " attr(href)}}
 #garden{scroll-margin-top:70px} @media(max-width:620px){#garden{scroll-margin-top:45px}}
+
+/* Portrait and contact */
+.portrait{max-width:264px;align-self:start;border:1px solid #ffffff26;border-radius:18px;overflow:hidden}
+.portrait img{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:center 29%}
+#contact .split{grid-template-columns:35% 1fr;gap:6%}
+.email{display:inline-block;margin-top:20px;color:var(--accent);overflow-wrap:anywhere}
+#contact a:hover{text-decoration:underline}
+#messageForm{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+#messageForm label{display:grid;gap:8px;font-weight:500;font-size:15px}
+#messageForm :is(input,textarea):not([hidden]){width:100%;min-width:0;box-sizing:border-box;border-radius:9px;border:1px solid #33394a;background:#101523;color:white;font:400 16px/1.5 Outfit,Arial,sans-serif;padding:12px 15px;resize:vertical}
+#messageForm :is(input,textarea):focus{outline:2px solid var(--accent);outline-offset:2px}
+.full{grid-column:1/-1}
+.send{display:flex;align-items:center;gap:20px}
+.send button{background:#54ddd9;color:#041620;border-radius:40px;padding:12px 23px;font-weight:600;white-space:nowrap}
+.send button:hover{background:#9cf7ed}
+.send button:disabled{opacity:.65;cursor:wait}
+.send span{font-size:14px;color:var(--muted)}
+#delivery{font-size:16px;margin:0;color:#8cebe4}
+#delivery:empty{display:none}
+#delivery[data-error=true]{color:#ffbfac}
+@media(max-width:1000px){.portrait{width:86%}}
+@media(max-width:880px){#about,#contact .split{grid-template-columns:1fr;gap:28px}.portrait{max-width:200px}.contact-copy{max-width:550px}}
+@media(max-width:540px){#messageForm{grid-template-columns:1fr}.send{align-items:flex-start;flex-direction:column;gap:12px}nav{margin:0 3%;height:86px;display:grid;grid-template-columns:auto 1fr;grid-template-rows:42px 42px}.modes{justify-self:end}.navlinks{grid-column:1/-1;justify-content:space-between}.navlinks a,.navlinks button{padding:6px 0}#settings{top:90px}#hero{height:calc(100svh - 87px)}:root{scroll-padding-top:87px}.portrait{max-width:160px}.portrait img{aspect-ratio:1;object-position:center 15%}}

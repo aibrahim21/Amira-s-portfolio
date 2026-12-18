@@ -5,13 +5,13 @@
 <title>Amira Hassan | Data Analyst</title>
 <meta name="description" content="Amira Hassan’s portfolio of data analysis, Power BI and web projects.">
 <link rel="preload" href="Outfit.ttf" as="font" type="font/ttf" crossorigin>
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="style.css?v=2">
 </head>
 <body id="top">
 <header><nav>
 <a class="brand" href="#top" aria-label="Amira Hassan home"><svg width="30" height="30" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linejoin="round"><path d="M2 27 11 5l9 22M6 18h22M18 5v22M28 5v22"/></svg></a>
 <div class="modes"><button aria-pressed="true">Vector</button><button aria-pressed="false">Voronoi</button></div>
-<div class="navlinks"><a href="#garden">Garden</a><a href="#about">About</a><button id="cv">CV</button><button id="gear" aria-label="Animation settings" aria-expanded="false" aria-controls="settings">⚙</button></div>
+<div class="navlinks"><a href="#garden">Garden</a><a href="#about">About</a><a href="#contact">Contact</a><button id="cv">CV</button><button id="gear" aria-label="Animation settings" aria-expanded="false" aria-controls="settings">⚙</button></div>
 </nav></header>
 <aside id="settings" hidden><div class="row"><h3 id="mode"></h3><button id="hide" aria-label="Close settings">×</button></div>
 <div id="ranges"></div><label>Palette<select id="palette"><option>Prism</option><option>Ocean</option><option>Orchid</option><option>Ember</option></select></label>
@@ -30,12 +30,30 @@
 <p><strong>Sleep &amp; Lifestyle</strong> · Explored sleep and stress patterns for 374 people across 11 occupations.</p>
 <h3>Technical skills</h3><p>Power BI, DAX, Power Query, Excel, SQL, PostgreSQL, Python, pandas, Figma, HTML, CSS and JavaScript.</p>
 <h3>Training</h3><p>Route Academy · Data Analysis, 2026<br>Information Technology Institute · Full-stack development and data analysis, 2025</p>
-<h3>Education</h3><p>Assiut University · B.Sc. in Biomathematics, Bioinformatics and Computational Biology, 2022<br>Michigan State University · Computer Science exchange, 2019</p>
+<h3>Education</h3><p>Assiut University · Bachelor’s degree in Bioinformatics, 2022<br>Michigan State University · Computer Science exchange, 2019</p>
 </template>
-<section class="wrap section split" id="about"><h2>About me</h2><div><p>I’m Amira, a data analyst based in Cairo, Egypt. I studied bioinformatics at Assiut University and spent a semester studying computer science at Michigan State University.</p><p>My first question when I open a dataset is “What does one row represent?” My last one is “What will someone understand when they click this filter?” That second question draws on my experience in web development.</p>
+<section class="wrap section split" id="about">
+<div class="portrait"><img src="amira-hassan.jpg" alt="Amira Hassan" width="864" height="1152" loading="lazy"></div>
+<div><h2>About me</h2><p>I’m Amira, a data analyst based in Cairo, Egypt. I studied bioinformatics at Assiut University and spent a semester studying computer science at Michigan State University.</p><p>My first question when I open a dataset is “What does one row represent?” My last one is “What will someone understand when they click this filter?” That second question draws on my experience in web development.</p>
 <dl><dt>Analysis</dt><dd>SQL, PostgreSQL, Python, pandas, Excel</dd><dt>Reporting</dt><dd>Power BI, DAX, Power Query</dd><dt>Design</dt><dd>Figma, HTML, CSS, JavaScript</dd></dl></div></section>
 </main>
-<footer id="contact"><div class="wrap section split"><h2>Get in touch</h2><div><p>I’m interested in data analyst and business intelligence roles. Reach me on LinkedIn to talk about a project or an opportunity.</p><div class="links"><a class="primary" href="https://www.linkedin.com/in/amirah1999/">Connect on LinkedIn</a><a href="https://github.com/aibrahim21">GitHub</a></div></div></div></footer>
+<footer id="contact"><div class="wrap section split">
+<div class="contact-copy">
+<h2>Get in touch</h2>
+<p>Have a data analyst role in mind or a question about a project? Send me a note here.</p>
+<a class="email" href="mailto:aibrahim2330@gmail.com">aibrahim2330@gmail.com</a>
+<div class="links"><a href="https://www.linkedin.com/in/amirah1999/">LinkedIn</a><a href="https://github.com/aibrahim21">GitHub</a></div>
+</div>
+<form id="messageForm" method="post" action="https://formsubmit.co/aibrahim2330@gmail.com">
+<input type="hidden" name="_subject" value="New message from Amira’s portfolio">
+<input type="text" name="_honey" autocomplete="off" tabindex="-1" hidden>
+<label>Your name<input required autocomplete="name" name="name" maxlength="100" placeholder="Full name"></label>
+<label>Your email<input required type="email" autocomplete="email" name="email" maxlength="254" placeholder="you@example.com"></label>
+<label class="full">Message<textarea required name="message" maxlength="3500" rows="5" placeholder="What would you like to discuss?"></textarea></label>
+<div class="full send"><button type="submit">Send message</button><span>FormSubmit forwards your name, email and message to me.</span></div>
+<p id="delivery" role="status" aria-live="polite" class="full"></p>
+</form>
+</div></footer>
 <dialog aria-labelledby="title"><button class="close" aria-label="Close project">×</button><div id="detail"></div></dialog>
-<script src="portfolio.js"></script><script src="art.js"></script></body></html>
+<script src="portfolio.js?v=2"></script><script src="art.js"></script></body></html>
 
